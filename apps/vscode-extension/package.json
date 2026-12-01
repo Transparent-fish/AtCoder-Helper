@@ -86,7 +86,7 @@
     "@vscode/test-electron": "^2.3.8",
     "concurrently": "^8.2.2",
     "css-loader": "^6.8.1",
-    "glob": "^10.3.10",
+    "glob": "^14.0.6",
     "mocha": "^10.2.0",
     "postcss-loader": "^8.1.1",
     "style-loader": "^3.3.3",
